@@ -6,6 +6,6 @@
 * [January 29 data strategy session](https://github.com/ADAPTABLETRIAL/REFERENCE/blob/master/2016-01-29%20ADAPTABLE%20data%20strategy.pdf)
 
 ###ADAPTABLE presentation at the [AMIA Joint Summits 2016] (https://www.amia.org/jointsummits2016)
-**Design and Architecture of a Distributed Network Pragmatic Clinical Trial: The PCORnet ADAPTABLE Study**  
+*Design and Architecture of a Distributed Network Pragmatic Clinical Trial: The PCORnet ADAPTABLE Study*  
 * [Link to abstract](https://github.com/ADAPTABLETRIAL/REFERENCE/blob/master/2016-01-07%20ADAPTABLE%20AMIA%20abstract.pdf)  
 * [Link to slides](https://github.com/ADAPTABLETRIAL/REFERENCE/blob/master/2016-03-24%20ADAPTABLE%20AMIA%20podium.pdf)
