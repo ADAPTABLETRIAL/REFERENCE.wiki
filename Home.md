@@ -1,4 +1,4 @@
-**Patient-reported item set from ADAPTABLE in Logical Observation Identifiers Names and Codes (LOINC) version 2.64**
+**Patient-reported item set from ADAPTABLE in LOINC version 2.64**
 https://s.details.loinc.org/LOINC/89070-7.html?sections=Comprehensive 
 
 **Earlier ADAPTABLE data strategy sessions, 2015-2016**
