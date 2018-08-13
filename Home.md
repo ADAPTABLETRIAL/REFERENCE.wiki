@@ -1,5 +1,6 @@
-**Patient-reported item set from ADAPTABLE in Logical Observation Identifiers Names and Codes (LOINC) version 2.64
+**Patient-reported item set from ADAPTABLE in Logical Observation Identifiers Names and Codes (LOINC) version 2.64**
 https://s.details.loinc.org/LOINC/89070-7.html?sections=Comprehensive 
+
 **Earlier ADAPTABLE data strategy sessions, 2015-2016**
 * [September 4 phenotyping working session](https://github.com/ADAPTABLETRIAL/REFERENCE/blob/master/2015-09-04%20Phenotyping%20working%20session.pdf)
 * [September 25 data strategy session](https://github.com/ADAPTABLETRIAL/REFERENCE/blob/master/2015-09-25%20ADAPTABLE%20data%20strategy.pdf)
